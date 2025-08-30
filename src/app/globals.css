@@ -116,3 +116,43 @@
     animation-delay: 0.4s;
   }
 }
+
+.service-btn, .time-btn {
+          display: inline-block;
+          margin: 5px;
+          padding: 8px 16px;
+          background: #16a34a;
+          color: white;
+          border: none;
+          border-radius: 20px;
+          cursor: pointer;
+          transition: all 0.3s ease;
+          text-decoration: none;
+        }
+        
+        .service-btn:hover, .time-btn:hover {
+          background: #15803d;
+          transform: scale(1.05);
+        }
+        
+        .confirm-btn {
+          background: #16a34a;
+          color: white;
+          border: none;
+          padding: 12px 24px;
+          border-radius: 8px;
+          cursor: pointer;
+          margin: 5px;
+          font-weight: bold;
+        }
+        
+        .cancel-btn {
+          background: #6b7280;
+          color: white;
+          border: none;
+          padding: 12px 24px;
+          border-radius: 8px;
+          cursor: pointer;
+          margin: 5px;
+        }
+      

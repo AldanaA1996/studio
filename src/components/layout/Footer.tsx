@@ -22,9 +22,9 @@ export function Footer() {
         <p className="text-sm">
           &copy; {currentYear} Kaûna Estudio Cosmetológico. All rights reserved.
         </p>
-        <p className="text-xs mt-2">
-          Designed with <span className="text-primary">&hearts;</span> by StrayDev
-        </p>
+        <a href="https://commitpath.online" className="text-xs mt-2" target="_blank" rel="noopener noreferrer">
+          Designed with <span className="text-primary">&hearts;</span> by CommitPath
+        </a>
       </div>
     </footer>
   );
