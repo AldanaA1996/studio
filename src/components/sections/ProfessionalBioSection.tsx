@@ -29,17 +29,17 @@ export function ProfessionalBioSection() {
       <div className="container mx-auto px-4 flex flex-col items-center">
         
 
-        <Card className="overflow-hidden shadow-xl w-full bg-card animate-fade-in-up opacity-0 
+        <Card className="overflow-hidden shadow-xl w-4/5 bg-card animate-fade-in-up opacity-0 
                          md:max-w-7xl ">
           <div className="flex flex-col md:flex-row">
 
             {/* Imagen */}
-            <div className="relative w-full h-64 md:w-1/3 md:h-[500px] lg:h-[550px]">
+            <div className="relative w-full h-64 md:w-1/2 md:h-auto">
               <Image
-                src="/images/ale.jpg"
+                src="/images/kauna-93.jpg"
                 alt="Retrato de Alejandra Cattaneo"
                 fill
-                className="object-cover object-center"
+                className="object-cover"
                 priority
               />
             </div>

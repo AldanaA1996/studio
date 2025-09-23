@@ -5,9 +5,9 @@ import { WhatsAppButton } from '@/components/ui/WhatsAppButton';
 import { WHATSAPP_NUMBER } from '@/config/constants';
 
 const locationImages = [
-  { src: "https://placehold.co/800x400.png", alt: "Interior del centro Kaûna 1", hint: "spa interior" },
-  { src: "https://placehold.co/800x400.png", alt: "Sala de tratamientos de Kaûna", hint: "treatment room" },
-  { src: "https://placehold.co/800x400.png", alt: "Área de relajación de Kaûna", hint: "relaxation area" },
+  { src: "/images/kauna-222.jpg", alt: "Interior del centro Kaûna 1", hint: "spa interior" },
+  { src: "/images/kauna-44.jpg", alt: "Sala de tratamientos de Kaûna", hint: "treatment room" },
+  { src: "/images/kauna-7.jpg", alt: "Área de relajación de Kaûna", hint: "relaxation area" },
 ];
 
 export function LocationSection() {
