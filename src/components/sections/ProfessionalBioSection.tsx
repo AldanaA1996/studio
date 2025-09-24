@@ -26,10 +26,10 @@ export function ProfessionalBioSection() {
       id="professional"
       className="relative min-h-screen flex flex-col justify-center items-center bg-background py-8"
     >
-      <div className="container mx-auto px-4 flex flex-col items-center">
+      <div className=" w-4/5  flex flex-col items-center">
         
 
-        <Card className="overflow-hidden shadow-xl w-4/5 bg-card animate-fade-in-up opacity-0 
+        <Card className="overflow-hidden shadow-xl w-full md:full bg-card animate-fade-in-up opacity-0 
                          md:max-w-7xl ">
           <div className="flex flex-col md:flex-row">
 

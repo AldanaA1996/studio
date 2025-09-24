@@ -23,7 +23,7 @@ export function Footer() {
           &copy; {currentYear} Kaûna Estudio Cosmetológico. All rights reserved.
         </p>
         <p className="text-xs mt-2">
-          Designed with <span className="text-primary">&hearts;</span> by StrayDev
+          Designed with <span className="text-primary">&hearts;</span> by <a href="https://commitpath.online">Vorya Digital </a>
         </p>
       </div>
     </footer>
