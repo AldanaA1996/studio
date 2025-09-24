@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'Kaûna - Estudio Cosmetológico Integral',
+  title: 'Studio Kaûna - Estudio Cosmetológico Integral',
   description: 'Un espacio de cuidado integral, combinando técnicas de cosmetología natural, masajes faciales y fitoterapia.',
 };
 
