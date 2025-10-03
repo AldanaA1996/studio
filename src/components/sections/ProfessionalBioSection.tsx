@@ -36,7 +36,7 @@ export function ProfessionalBioSection() {
             {/* Imagen */}
             <div className="relative w-full h-64 md:w-1/2 md:h-auto">
               <Image
-                src="/images/kauna-93.jpg"
+                src="/images/kauna-70.jpg"
                 alt="Retrato de Alejandra Cattaneo"
                 fill
                 className="object-cover"
